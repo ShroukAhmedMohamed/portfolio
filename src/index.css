@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Yellowtail&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+}
+
+@keyframes marquee-fast {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee-fast {
+  display: flex;
+  animation: marquee-fast 7s linear infinite; 
+}
+
+
+.marquee-container:hover .animate-marquee-fast {
+  animation-duration: 16s; 
+}
+html {
+  scroll-behavior: smooth;
+}
